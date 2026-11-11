@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import Link from "next/link";
 import { Inter, IBM_Plex_Mono } from "next/font/google";
 
 const inter = Inter({
@@ -168,7 +169,7 @@ export default function KebijakanPrivasiPage() {
           className="mb-5 inline-flex items-center gap-2 rounded-full px-3 py-1 text-xs font-medium"
           style={{ backgroundColor: C.accentSoft, color: C.accent, fontFamily: "var(--font-mono)" }}
         >
-          Diperbarui 18 Juni 2026
+          Diperbarui 11 Nov 2026
         </div>
         <h1 className="max-w-2xl text-4xl font-bold tracking-tight md:text-5xl">
           Kebijakan Privasi
@@ -345,7 +346,15 @@ export default function KebijakanPrivasiPage() {
                 Data pengguna akan disimpan selama akun masih aktif atau selama
                 diperlukan untuk menyediakan layanan aplikasi. Pengguna dapat
                 meminta penghapusan data dengan menghubungi kami melalui alamat
-                email yang tercantum di bawah.
+                email yang tercantum di bawah atau melalui halaman resmi{" "}
+                <Link
+                  href="/delete-account"
+                  className="font-medium underline hover:opacity-80"
+                  style={{ color: C.accent }}
+                >
+                  Permintaan Penghapusan Akun &amp; Data
+                </Link>
+                .
               </p>
             </SectionBlock>
 
