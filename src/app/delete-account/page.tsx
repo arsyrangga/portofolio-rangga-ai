@@ -51,6 +51,13 @@ const APPS: AppOption[] = [
     notesEn: "User account, draft stories, novel chapters, and AI generated data.",
   },
   {
+    id: "bapakost",
+    name: "BapaKost",
+    category: "Game Simulasi / Simulation Game",
+    notes: "Akun game (username & nama tampilan), cloud save, papan peringkat, pertemanan, dan denah kos publik.",
+    notesEn: "Game account (username & display name), cloud saves, leaderboard, friends, and public kos snapshot.",
+  },
+  {
     id: "lainnya",
     name: "Aplikasi Lainnya (RanggaAI)",
     category: "Lainnya / Other Apps",
@@ -687,6 +694,13 @@ Thank you.`;
             {lang === "id" ? "Tautan Kebijakan Terkait:" : "Related Policies & Links:"}
           </h3>
           <div className="flex flex-wrap gap-4 text-xs font-semibold">
+            <Link
+              href="/privacy-bapakost"
+              className="inline-flex items-center gap-1.5 text-emerald-600 dark:text-emerald-400 hover:underline"
+            >
+              <ExternalLink className="w-3.5 h-3.5" />
+              Kebijakan Privasi BapaKost
+            </Link>
             <Link
               href="/privacy-kas"
               className="inline-flex items-center gap-1.5 text-emerald-600 dark:text-emerald-400 hover:underline"
